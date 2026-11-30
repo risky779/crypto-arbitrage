@@ -1,5 +1,5 @@
 const pnlData = {
-  "updated_at": "2026-12-01 04:32:36",
+  "updated_at": "2026-12-01 05:32:55",
   "live_bots": {
     "hedge_swing": {
       "cycles": 3,
@@ -305,94 +305,94 @@ const pnlData = {
     "bithumb": [
       {
         "coin": "ATOM",
-        "bithumb_krw": 1557.0,
-        "okx_usdt": 1.155,
-        "okx_krw": 1541.095161375,
-        "raw_spread": -1.02,
+        "bithumb_krw": 1553.0,
+        "okx_usdt": 1.154,
+        "okx_krw": 1539.76087985,
+        "raw_spread": -0.85,
         "friction": 0.33,
-        "net_spread": -1.35,
+        "net_spread": -1.18,
         "target_spread": 1.0
       },
       {
         "coin": "DOGE",
-        "bithumb_krw": 78.3,
-        "okx_usdt": 0.05783,
-        "okx_krw": 77.16150059075001,
-        "raw_spread": -1.45,
+        "bithumb_krw": 78.21,
+        "okx_usdt": 0.05773,
+        "okx_krw": 77.02807243825,
+        "raw_spread": -1.51,
         "friction": 0.33,
-        "net_spread": -1.78,
+        "net_spread": -1.84,
         "target_spread": 1.0
       },
       {
         "coin": "ADA",
         "bithumb_krw": 194.0,
-        "okx_usdt": 0.1434,
-        "okx_krw": 191.335970685,
-        "raw_spread": -1.37,
+        "okx_usdt": 0.1433,
+        "okx_krw": 191.20254253250002,
+        "raw_spread": -1.44,
         "friction": 0.33,
-        "net_spread": -1.7,
+        "net_spread": -1.77,
         "target_spread": 1.0
       },
       {
         "coin": "SOL",
-        "bithumb_krw": 95300.0,
+        "bithumb_krw": 95400.0,
         "okx_usdt": 70.44,
         "okx_krw": 93986.79062100001,
-        "raw_spread": -1.38,
+        "raw_spread": -1.48,
         "friction": 0.33,
-        "net_spread": -1.71,
+        "net_spread": -1.81,
         "target_spread": 1.0
       },
       {
         "coin": "XRP",
-        "bithumb_krw": 1255.0,
-        "okx_usdt": 0.9273,
-        "okx_krw": 1237.2792581325002,
-        "raw_spread": -1.41,
+        "bithumb_krw": 1253.0,
+        "okx_usdt": 0.9247,
+        "okx_krw": 1233.8101261675001,
+        "raw_spread": -1.53,
         "friction": 0.33,
-        "net_spread": -1.74,
+        "net_spread": -1.86,
         "target_spread": 1.0
       },
       {
         "coin": "ENA",
         "bithumb_krw": 134.0,
-        "okx_usdt": 0.09912,
-        "okx_krw": 132.253984758,
-        "raw_spread": -1.3,
+        "okx_usdt": 0.09894,
+        "okx_krw": 132.01381408350002,
+        "raw_spread": -1.48,
         "friction": 0.33,
-        "net_spread": -1.63,
+        "net_spread": -1.81,
         "target_spread": 1.0
       }
     ],
     "coinone": [
       {
         "coin": "ATOM",
-        "coinone_krw": 1574.0,
-        "okx_usdt": 1.155,
-        "okx_krw": 1541.095161375,
-        "raw_spread": -2.09,
+        "coinone_krw": 1565.0,
+        "okx_usdt": 1.154,
+        "okx_krw": 1539.76087985,
+        "raw_spread": -1.61,
         "friction": 0.33,
-        "net_spread": -2.42,
+        "net_spread": -1.94,
         "target_spread": 1.2
       },
       {
         "coin": "DOGE",
-        "coinone_krw": 78.3,
-        "okx_usdt": 0.05783,
-        "okx_krw": 77.16150059075001,
-        "raw_spread": -1.45,
+        "coinone_krw": 78.2,
+        "okx_usdt": 0.05773,
+        "okx_krw": 77.02807243825,
+        "raw_spread": -1.5,
         "friction": 0.33,
-        "net_spread": -1.78,
+        "net_spread": -1.83,
         "target_spread": 1.2
       },
       {
         "coin": "ADA",
         "coinone_krw": 194.1,
-        "okx_usdt": 0.1434,
-        "okx_krw": 191.335970685,
-        "raw_spread": -1.42,
+        "okx_usdt": 0.1433,
+        "okx_krw": 191.20254253250002,
+        "raw_spread": -1.49,
         "friction": 0.33,
-        "net_spread": -1.75,
+        "net_spread": -1.82,
         "target_spread": 1.2
       },
       {
@@ -406,7 +406,7 @@ const pnlData = {
         "target_spread": 1.2
       }
     ],
-    "updated_at": "2026-12-01 04:32:37"
+    "updated_at": "2026-12-01 05:32:56"
   },
   "perp_hedge_bot": {
     "label": "\ud604\uc120\ubd07 (RE/ZRO/CRV/EDEN)",
