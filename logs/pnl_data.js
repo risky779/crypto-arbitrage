@@ -1,5 +1,5 @@
 const pnlData = {
-  "updated_at": "2026-12-01 08:33:53",
+  "updated_at": "2026-12-01 09:34:13",
   "live_bots": {
     "hedge_swing": {
       "cycles": 3,
@@ -18,21 +18,21 @@ const pnlData = {
       "total_krw": 590560
     }
   ],
-  "usd_krw": 1334.281525,
-  "total_asset_krw": 1173716.9506696374,
+  "usd_krw": 1327.602215,
+  "total_asset_krw": 1172261.8262499326,
   "seed": {
-    "seed_krw": 915578.17683425,
+    "seed_krw": 915450.13446155,
     "seed_date": "2026-07-02",
     "days_since_seed": 152,
-    "seed_yield_pct": 28.194072375986657,
-    "seed_pnl_krw": 258138.77383538752,
-    "avg_daily_yield_pct": 2.8194072375986656
+    "seed_yield_pct": 28.053050856716972,
+    "seed_pnl_krw": 256811.6917883825,
+    "avg_daily_yield_pct": 2.805305085671697
   },
-  "seed_krw": 915578.17683425,
+  "seed_krw": 915450.13446155,
   "seeds": {
     "a": 780000.0,
     "b": 110000.0,
-    "c_krw": 25578.176834250004,
+    "c_krw": 25450.13446155,
     "c_usd": 19.17
   },
   "balances": {
@@ -58,19 +58,19 @@ const pnlData = {
     "cash_carry": false
   },
   "summary": {
-    "total_profit_krw": 258138.77383538752,
-    "total_profit_usd": 193.46649788573478,
+    "total_profit_krw": 256811.6917883825,
+    "total_profit_usd": 193.44024052293597,
     "operating_days": 10,
     "total_trades": 271,
-    "avg_daily_yield": 2.8194072375986656,
-    "projected_monthly_yield": 84.58221712795996,
-    "tot_a_krw": 266450.01627563755,
-    "recorded_a_krw": 266450.01627563755,
+    "avg_daily_yield": 2.805305085671697,
+    "projected_monthly_yield": 84.15915257015091,
+    "tot_a_krw": 265116.1881255325,
+    "recorded_a_krw": 265116.1881255325,
     "unrecorded_a_krw": 0.0,
     "measured_asset_a_krw": null,
     "real_daily_a_krw": null,
-    "yield_a": 34.16025849687661,
-    "avg_yield_a": 3.416025849687661,
+    "yield_a": 33.989254887888784,
+    "avg_yield_a": 3.3989254887888785,
     "tot_b_krw": -6963.618100000007,
     "recorded_b_krw": 0.0,
     "unrecorded_b_krw": -6963.618100000007,
@@ -78,7 +78,7 @@ const pnlData = {
     "real_daily_b_krw": 0.0,
     "yield_b": -6.330561909090915,
     "avg_yield_b": -0.6330561909090915,
-    "tot_c_krw": -1347.6243402500002,
+    "tot_c_krw": -1340.87823715,
     "tot_c_usd": -1.01,
     "yield_c": -5.268648930620761,
     "avg_yield_c": -0.5268648930620761
@@ -96,16 +96,16 @@ const pnlData = {
       "b_usd": 0.0,
       "c_usd": 0.0,
       "total_usd": 0.3529,
-      "cum_a_krw": 470.8679501725,
+      "cum_a_krw": 468.51082167349995,
       "cum_b_krw": 0.0,
       "cum_c_krw": 0.0,
-      "cum_total_krw": 470.8679501725,
-      "asset_a_krw": 780470.8679501725,
+      "cum_total_krw": 468.51082167349995,
+      "asset_a_krw": 780468.5108216736,
       "asset_b_krw": 110000.0,
-      "asset_c_krw": 25578.176834250004,
-      "total_asset_krw": 916049.0447844225,
-      "yield_pct": 0.06036768591955129,
-      "month_to_date_yield_pct": 0.06036768591955129,
+      "asset_c_krw": 25450.13446155,
+      "total_asset_krw": 915918.6452832236,
+      "yield_pct": 0.06006548995814102,
+      "month_to_date_yield_pct": 0.06006548995814102,
       "target_met": false,
       "trades": 1,
       "live": 1,
@@ -117,16 +117,16 @@ const pnlData = {
       "b_usd": 0.0,
       "c_usd": -1.01,
       "total_usd": 4.402299999999999,
-      "cum_a_krw": 7692.399847930001,
+      "cum_a_krw": 7653.892289918,
       "cum_b_krw": 0.0,
-      "cum_c_krw": -1347.6243402500002,
-      "cum_total_krw": 6344.775507680001,
-      "asset_a_krw": 787692.39984793,
+      "cum_c_krw": -1340.87823715,
+      "cum_total_krw": 6313.014052768,
+      "asset_a_krw": 787653.892289918,
       "asset_b_krw": 110000.0,
-      "asset_c_krw": 24230.552494000003,
-      "total_asset_krw": 921922.95234193,
-      "yield_pct": 0.925837422789423,
-      "month_to_date_yield_pct": 0.9862051087089745,
+      "asset_c_krw": 24109.256224399996,
+      "total_asset_krw": 921763.148514318,
+      "yield_pct": 0.9212027523390385,
+      "month_to_date_yield_pct": 0.9812682422971795,
       "target_met": false,
       "trades": 6,
       "live": 6,
@@ -138,16 +138,16 @@ const pnlData = {
       "b_usd": 0.0,
       "c_usd": 0.0,
       "total_usd": 0.3694,
-      "cum_a_krw": 8185.283443265001,
+      "cum_a_krw": 8144.308548138999,
       "cum_b_krw": 0.0,
-      "cum_c_krw": -1347.6243402500002,
-      "cum_total_krw": 6837.659103015,
-      "asset_a_krw": 788185.283443265,
+      "cum_c_krw": -1340.87823715,
+      "cum_total_krw": 6803.430310989,
+      "asset_a_krw": 788144.308548139,
       "asset_b_krw": 110000.0,
-      "asset_c_krw": 24230.552494000003,
-      "total_asset_krw": 922415.8359372651,
-      "yield_pct": 0.0631902045301282,
-      "month_to_date_yield_pct": 1.0493953132391027,
+      "asset_c_krw": 24109.256224399996,
+      "total_asset_krw": 922253.564772539,
+      "yield_pct": 0.06287387925910255,
+      "month_to_date_yield_pct": 1.0441421215562818,
       "target_met": false,
       "trades": 1,
       "live": 1,
@@ -159,16 +159,16 @@ const pnlData = {
       "b_usd": 0.0,
       "c_usd": 0.0,
       "total_usd": 0.1876,
-      "cum_a_krw": 8435.594657355,
+      "cum_a_krw": 8393.366723672998,
       "cum_b_krw": 0.0,
-      "cum_c_krw": -1347.6243402500002,
-      "cum_total_krw": 7087.9703171050005,
-      "asset_a_krw": 788435.594657355,
+      "cum_c_krw": -1340.87823715,
+      "cum_total_krw": 7052.488486522999,
+      "asset_a_krw": 788393.366723673,
       "asset_b_krw": 110000.0,
-      "asset_c_krw": 24230.552494000003,
-      "total_asset_krw": 922666.1471513549,
-      "yield_pct": 0.03209118129358974,
-      "month_to_date_yield_pct": 1.0814864945326925,
+      "asset_c_krw": 24109.256224399996,
+      "total_asset_krw": 922502.622948073,
+      "yield_pct": 0.03193053532487179,
+      "month_to_date_yield_pct": 1.0760726568811536,
       "target_met": false,
       "trades": 1,
       "live": 1,
@@ -180,16 +180,16 @@ const pnlData = {
       "b_usd": 0.0,
       "c_usd": 0.0,
       "total_usd": 0.5657,
-      "cum_a_krw": 9190.3977160475,
+      "cum_a_krw": 9144.391296698499,
       "cum_b_krw": 0.0,
-      "cum_c_krw": -1347.6243402500002,
-      "cum_total_krw": 7842.7733757975,
-      "asset_a_krw": 789190.3977160475,
+      "cum_c_krw": -1340.87823715,
+      "cum_total_krw": 7803.513059548499,
+      "asset_a_krw": 789144.3912966985,
       "asset_b_krw": 110000.0,
-      "asset_c_krw": 24230.552494000003,
-      "total_asset_krw": 923420.9502100474,
-      "yield_pct": 0.09676962290929488,
-      "month_to_date_yield_pct": 1.1782561174419872,
+      "asset_c_krw": 24109.256224399996,
+      "total_asset_krw": 923253.6475210985,
+      "yield_pct": 0.09628520166993589,
+      "month_to_date_yield_pct": 1.1723578585510896,
       "target_met": false,
       "trades": 1,
       "live": 1,
@@ -201,16 +201,16 @@ const pnlData = {
       "b_usd": 0.0,
       "c_usd": 0.0,
       "total_usd": 0.8555,
-      "cum_a_krw": 10331.875560684999,
+      "cum_a_krw": 10280.154991630998,
       "cum_b_krw": 0.0,
-      "cum_c_krw": -1347.6243402500002,
-      "cum_total_krw": 8984.251220435,
-      "asset_a_krw": 790331.875560685,
+      "cum_c_krw": -1340.87823715,
+      "cum_total_krw": 8939.276754481,
+      "asset_a_krw": 790280.154991631,
       "asset_b_krw": 110000.0,
-      "asset_c_krw": 24230.552494000003,
-      "total_asset_krw": 924562.428054685,
-      "yield_pct": 0.14634331341506412,
-      "month_to_date_yield_pct": 1.3245994308570512,
+      "asset_c_krw": 24109.256224399996,
+      "total_asset_krw": 924389.4112160311,
+      "yield_pct": 0.14561073011955125,
+      "month_to_date_yield_pct": 1.3179685886706407,
       "target_met": false,
       "trades": 2,
       "live": 2,
@@ -222,16 +222,16 @@ const pnlData = {
       "b_usd": 0.0,
       "c_usd": 0.0,
       "total_usd": 21.8762,
-      "cum_a_krw": 39520.88505789,
+      "cum_a_krw": 39323.04656741399,
       "cum_b_krw": 0.0,
-      "cum_c_krw": -1347.6243402500002,
-      "cum_total_krw": 38173.26071764,
-      "asset_a_krw": 819520.88505789,
+      "cum_c_krw": -1340.87823715,
+      "cum_total_krw": 37982.168330263994,
+      "asset_a_krw": 819323.046567414,
       "asset_b_krw": 110000.0,
-      "asset_c_krw": 24230.552494000003,
-      "total_asset_krw": 953751.43755189,
-      "yield_pct": 3.742180704769872,
-      "month_to_date_yield_pct": 5.0667801356269235,
+      "asset_c_krw": 24109.256224399996,
+      "total_asset_krw": 953432.302791814,
+      "yield_pct": 3.723447637920897,
+      "month_to_date_yield_pct": 5.041416226591537,
       "target_met": false,
       "trades": 35,
       "live": 35,
@@ -243,16 +243,16 @@ const pnlData = {
       "b_usd": 0.0,
       "c_usd": 0.0,
       "total_usd": 90.18950000000001,
-      "cum_a_krw": 159859.06865687753,
+      "cum_a_krw": 159058.82653715648,
       "cum_b_krw": 0.0,
-      "cum_c_krw": -1347.6243402500002,
-      "cum_total_krw": 158511.44431662752,
-      "asset_a_krw": 939859.0686568775,
+      "cum_c_krw": -1340.87823715,
+      "cum_total_krw": 157717.94830000648,
+      "asset_a_krw": 939058.8265371565,
       "asset_b_krw": 110000.0,
-      "asset_c_krw": 24230.552494000003,
-      "total_asset_krw": 1074089.6211508776,
-      "yield_pct": 15.427972256280453,
-      "month_to_date_yield_pct": 20.494752391907376,
+      "asset_c_krw": 24109.256224399996,
+      "total_asset_krw": 1073168.0827615564,
+      "yield_pct": 15.35074102176186,
+      "month_to_date_yield_pct": 20.392157248353396,
       "target_met": true,
       "trades": 85,
       "live": 85,
@@ -264,16 +264,16 @@ const pnlData = {
       "b_usd": 0.0,
       "c_usd": 0.0,
       "total_usd": 78.45860000000003,
-      "cum_a_krw": 264544.9291142426,
+      "cum_a_krw": 263220.63768295554,
       "cum_b_krw": 0.0,
-      "cum_c_krw": -1347.6243402500002,
-      "cum_total_krw": 263197.30477399257,
-      "asset_a_krw": 1044544.9291142425,
+      "cum_c_krw": -1340.87823715,
+      "cum_total_krw": 261879.75944580554,
+      "asset_a_krw": 1043220.6376829555,
       "asset_b_krw": 110000.0,
-      "asset_c_krw": 24230.552494000003,
-      "total_asset_krw": 1178775.4816082425,
-      "yield_pct": 13.421264161200646,
-      "month_to_date_yield_pct": 33.91601655310802,
+      "asset_c_krw": 24109.256224399996,
+      "total_asset_krw": 1177329.8939073554,
+      "yield_pct": 13.354078352025518,
+      "month_to_date_yield_pct": 33.74623560037892,
       "target_met": true,
       "trades": 130,
       "live": 130,
@@ -285,16 +285,16 @@ const pnlData = {
       "b_usd": 0.0,
       "c_usd": 0.0,
       "total_usd": 1.4278,
-      "cum_a_krw": 266450.01627563755,
+      "cum_a_krw": 265116.1881255325,
       "cum_b_krw": 0.0,
-      "cum_c_krw": -1347.6243402500002,
-      "cum_total_krw": 265102.39193538757,
-      "asset_a_krw": 1046450.0162756376,
+      "cum_c_krw": -1340.87823715,
+      "cum_total_krw": 263775.30988838256,
+      "asset_a_krw": 1045116.1881255326,
       "asset_b_krw": 110000.0,
-      "asset_c_krw": 24230.552494000003,
-      "total_asset_krw": 1180680.5687696375,
-      "yield_pct": 0.24424194376858974,
-      "month_to_date_yield_pct": 34.16025849687661,
+      "asset_c_krw": 24109.256224399996,
+      "total_asset_krw": 1179225.4443499325,
+      "yield_pct": 0.24301928750987178,
+      "month_to_date_yield_pct": 33.989254887888784,
       "target_met": true,
       "trades": 9,
       "live": 9,
@@ -305,108 +305,108 @@ const pnlData = {
     "bithumb": [
       {
         "coin": "ATOM",
-        "bithumb_krw": 1593.0,
-        "okx_usdt": 1.185,
-        "okx_krw": 1581.1236071250003,
-        "raw_spread": -0.75,
+        "bithumb_krw": 1815.0,
+        "okx_usdt": 1.191,
+        "okx_krw": 1581.174238065,
+        "raw_spread": -12.88,
         "friction": 0.33,
-        "net_spread": -1.08,
+        "net_spread": -13.21,
         "target_spread": 1.0
       },
       {
         "coin": "DOGE",
-        "bithumb_krw": 80.0,
-        "okx_usdt": 0.05929,
-        "okx_krw": 79.10955161725,
-        "raw_spread": -1.11,
+        "bithumb_krw": 79.64,
+        "okx_usdt": 0.05916,
+        "okx_krw": 78.5409470394,
+        "raw_spread": -1.38,
         "friction": 0.33,
-        "net_spread": -1.44,
+        "net_spread": -1.71,
         "target_spread": 1.0
       },
       {
         "coin": "ADA",
-        "bithumb_krw": 199.0,
-        "okx_usdt": 0.1473,
-        "okx_krw": 196.5396686325,
-        "raw_spread": -1.24,
+        "bithumb_krw": 198.0,
+        "okx_usdt": 0.147,
+        "okx_krw": 195.15752560499996,
+        "raw_spread": -1.44,
         "friction": 0.33,
-        "net_spread": -1.57,
+        "net_spread": -1.77,
         "target_spread": 1.0
       },
       {
         "coin": "SOL",
-        "bithumb_krw": 97800.0,
-        "okx_usdt": 72.55,
-        "okx_krw": 96802.12463875,
-        "raw_spread": -1.02,
+        "bithumb_krw": 97350.0,
+        "okx_usdt": 72.25,
+        "okx_krw": 95919.26003374999,
+        "raw_spread": -1.47,
         "friction": 0.33,
-        "net_spread": -1.35,
+        "net_spread": -1.8,
         "target_spread": 1.0
       },
       {
         "coin": "XRP",
-        "bithumb_krw": 1270.0,
-        "okx_usdt": 0.9425,
-        "okx_krw": 1257.5603373125,
-        "raw_spread": -0.98,
+        "bithumb_krw": 1266.0,
+        "okx_usdt": 0.9399,
+        "okx_krw": 1247.8133218785,
+        "raw_spread": -1.44,
         "friction": 0.33,
-        "net_spread": -1.31,
+        "net_spread": -1.77,
         "target_spread": 1.0
       },
       {
         "coin": "ENA",
         "bithumb_krw": 140.0,
-        "okx_usdt": 0.10363,
-        "okx_krw": 138.27159443575002,
-        "raw_spread": -1.23,
+        "okx_usdt": 0.10367,
+        "okx_krw": 137.63252162905,
+        "raw_spread": -1.69,
         "friction": 0.33,
-        "net_spread": -1.56,
+        "net_spread": -2.02,
         "target_spread": 1.0
       }
     ],
     "coinone": [
       {
         "coin": "ATOM",
-        "coinone_krw": 1602.0,
-        "okx_usdt": 1.185,
-        "okx_krw": 1581.1236071250003,
-        "raw_spread": -1.3,
+        "coinone_krw": 1604.0,
+        "okx_usdt": 1.191,
+        "okx_krw": 1581.174238065,
+        "raw_spread": -1.42,
         "friction": 0.33,
-        "net_spread": -1.63,
+        "net_spread": -1.75,
         "target_spread": 1.2
       },
       {
         "coin": "DOGE",
-        "coinone_krw": 79.9,
-        "okx_usdt": 0.05929,
-        "okx_krw": 79.10955161725,
-        "raw_spread": -0.99,
+        "coinone_krw": 79.65,
+        "okx_usdt": 0.05916,
+        "okx_krw": 78.5409470394,
+        "raw_spread": -1.39,
         "friction": 0.33,
-        "net_spread": -1.32,
+        "net_spread": -1.72,
         "target_spread": 1.2
       },
       {
         "coin": "ADA",
-        "coinone_krw": 198.6,
-        "okx_usdt": 0.1473,
-        "okx_krw": 196.5396686325,
-        "raw_spread": -1.04,
+        "coinone_krw": 197.3,
+        "okx_usdt": 0.147,
+        "okx_krw": 195.15752560499996,
+        "raw_spread": -1.09,
         "friction": 0.33,
-        "net_spread": -1.37,
+        "net_spread": -1.42,
         "target_spread": 1.2
       },
       {
         "coin": "SOL",
-        "coinone_krw": 97800.0,
-        "okx_usdt": 72.55,
-        "okx_krw": 96802.12463875,
-        "raw_spread": -1.02,
+        "coinone_krw": 97250.0,
+        "okx_usdt": 72.25,
+        "okx_krw": 95919.26003374999,
+        "raw_spread": -1.37,
         "friction": 0.33,
-        "net_spread": -1.35,
+        "net_spread": -1.7,
         "target_spread": 1.2
       }
     ],
-    "updated_at": "2026-12-01 08:33:55"
+    "updated_at": "2026-12-01 09:34:14"
   },
   "perp_hedge_bot": {
     "label": "\ud604\uc120\ubd07 (RE/ZRO/CRV/EDEN)",
@@ -516,312 +516,312 @@ const pnlData = {
         "coin": "CRV",
         "pnl_usd": 0.7714,
         "cum_pnl_usd": 0.7714,
-        "cum_pnl_krw": 1029
+        "cum_pnl_krw": 1024
       },
       {
         "time": "2026-08-24T16:44:53.127980+09:00",
         "coin": "RE",
         "pnl_usd": 0.1827,
         "cum_pnl_usd": 0.9541,
-        "cum_pnl_krw": 1273
+        "cum_pnl_krw": 1267
       },
       {
         "time": "2026-08-24T17:58:19.265949+09:00",
         "coin": "ZRO",
         "pnl_usd": 0.3213,
         "cum_pnl_usd": 1.2754,
-        "cum_pnl_krw": 1702
+        "cum_pnl_krw": 1693
       },
       {
         "time": "2026-08-24T18:20:38.722317+09:00",
         "coin": "CRV",
         "pnl_usd": 0.445,
         "cum_pnl_usd": 1.7204,
-        "cum_pnl_krw": 2295
+        "cum_pnl_krw": 2284
       },
       {
         "time": "2026-08-24T19:33:27.885904+09:00",
         "coin": "ZRO",
         "pnl_usd": 0.1276,
         "cum_pnl_usd": 1.848,
-        "cum_pnl_krw": 2466
+        "cum_pnl_krw": 2453
       },
       {
         "time": "2026-08-24T20:20:57.413083+09:00",
         "coin": "CRV",
         "pnl_usd": -0.0566,
         "cum_pnl_usd": 1.7914,
-        "cum_pnl_krw": 2390
+        "cum_pnl_krw": 2378
       },
       {
         "time": "2026-08-24T22:21:20.286179+09:00",
         "coin": "CRV",
         "pnl_usd": 0.0888,
         "cum_pnl_usd": 1.8802,
-        "cum_pnl_krw": 2509
+        "cum_pnl_krw": 2496
       },
       {
         "time": "2026-08-24T22:22:38.189536+09:00",
         "coin": "RE",
         "pnl_usd": 0.0707,
         "cum_pnl_usd": 1.9509,
-        "cum_pnl_krw": 2603
+        "cum_pnl_krw": 2590
       },
       {
         "time": "2026-08-24T22:26:34.185409+09:00",
         "coin": "ZRO",
         "pnl_usd": 0.2546,
         "cum_pnl_usd": 2.2055,
-        "cum_pnl_krw": 2943
+        "cum_pnl_krw": 2928
       },
       {
         "time": "2026-08-24T22:43:08.284738+09:00",
         "coin": "RE",
         "pnl_usd": -0.0006,
         "cum_pnl_usd": 2.2049,
-        "cum_pnl_krw": 2942
+        "cum_pnl_krw": 2927
       },
       {
         "time": "2026-08-25T00:19:33.329644+09:00",
         "coin": "ZRO",
         "pnl_usd": 0.0111,
         "cum_pnl_usd": 2.216,
-        "cum_pnl_krw": 2957
+        "cum_pnl_krw": 2942
       },
       {
         "time": "2026-08-25T00:44:08.531300+09:00",
         "coin": "CRV",
         "pnl_usd": 0.1647,
         "cum_pnl_usd": 2.3807,
-        "cum_pnl_krw": 3177
+        "cum_pnl_krw": 3161
       },
       {
         "time": "2026-08-25T01:01:32.158984+09:00",
         "coin": "RE",
         "pnl_usd": -0.0223,
         "cum_pnl_usd": 2.3584,
-        "cum_pnl_krw": 3147
+        "cum_pnl_krw": 3131
       },
       {
         "time": "2026-08-25T10:19:42.057656+09:00",
         "coin": "CRV",
         "pnl_usd": 0.0733,
         "cum_pnl_usd": 2.4317,
-        "cum_pnl_krw": 3245
+        "cum_pnl_krw": 3228
       },
       {
         "time": "2026-08-25T11:22:31.174556+09:00",
         "coin": "CRV",
         "pnl_usd": 0.2859,
         "cum_pnl_usd": 2.7176,
-        "cum_pnl_krw": 3626
+        "cum_pnl_krw": 3608
       },
       {
         "time": "2026-08-25T12:43:26.425119+09:00",
         "coin": "RE",
         "pnl_usd": 0.1991,
         "cum_pnl_usd": 2.9167,
-        "cum_pnl_krw": 3892
+        "cum_pnl_krw": 3872
       },
       {
         "time": "2026-08-25T13:32:59.507265+09:00",
         "coin": "CRV",
         "pnl_usd": 0.2737,
         "cum_pnl_usd": 3.1904,
-        "cum_pnl_krw": 4257
+        "cum_pnl_krw": 4236
       },
       {
         "time": "2026-08-25T15:36:35.322641+09:00",
         "coin": "CRV",
         "pnl_usd": 0.048,
         "cum_pnl_usd": 3.2384,
-        "cum_pnl_krw": 4321
+        "cum_pnl_krw": 4299
       },
       {
         "time": "2026-08-25T16:17:35.912815+09:00",
         "coin": "CRV",
         "pnl_usd": 0.1386,
         "cum_pnl_usd": 3.377,
-        "cum_pnl_krw": 4506
+        "cum_pnl_krw": 4483
       },
       {
         "time": "2026-08-25T18:54:18.384339+09:00",
         "coin": "CRV",
         "pnl_usd": -0.2299,
         "cum_pnl_usd": 3.1471,
-        "cum_pnl_krw": 4199
+        "cum_pnl_krw": 4178
       },
       {
         "time": "2026-08-25T21:33:50.320635+09:00",
         "coin": "CRV",
         "pnl_usd": 0.0877,
         "cum_pnl_usd": 3.2348,
-        "cum_pnl_krw": 4316
+        "cum_pnl_krw": 4295
       },
       {
         "time": "2026-08-25T23:53:18.539971+09:00",
         "coin": "CRV",
         "pnl_usd": 0.2168,
         "cum_pnl_usd": 3.4516,
-        "cum_pnl_krw": 4605
+        "cum_pnl_krw": 4582
       },
       {
         "time": "2026-08-26T02:22:20.574576+09:00",
         "coin": "RE",
         "pnl_usd": -0.1439,
         "cum_pnl_usd": 3.3077,
-        "cum_pnl_krw": 4413
+        "cum_pnl_krw": 4391
       },
       {
         "time": "2026-08-26T03:43:04.537221+09:00",
         "coin": "CRV",
         "pnl_usd": 0.1356,
         "cum_pnl_usd": 3.4433,
-        "cum_pnl_krw": 4594
+        "cum_pnl_krw": 4571
       },
       {
         "time": "2026-08-26T04:07:25.783688+09:00",
         "coin": "CRV",
         "pnl_usd": 0.4186,
         "cum_pnl_usd": 3.8619,
-        "cum_pnl_krw": 5153
+        "cum_pnl_krw": 5127
       },
       {
         "time": "2026-08-26T04:42:42.937506+09:00",
         "coin": "CRV",
         "pnl_usd": 0.4594,
         "cum_pnl_usd": 4.3213,
-        "cum_pnl_krw": 5766
+        "cum_pnl_krw": 5737
       },
       {
         "time": "2026-08-26T06:53:37.243727+09:00",
         "coin": "CRV",
         "pnl_usd": 0.3529,
         "cum_pnl_usd": 4.6742,
-        "cum_pnl_krw": 6237
+        "cum_pnl_krw": 6205
       },
       {
         "time": "2026-08-26T09:01:19.002061+09:00",
         "coin": "CRV",
         "pnl_usd": 0.2528,
         "cum_pnl_usd": 4.927,
-        "cum_pnl_krw": 6574
+        "cum_pnl_krw": 6541
       },
       {
         "time": "2026-08-26T11:13:20.141631+09:00",
         "coin": "CRV",
         "pnl_usd": -0.1445,
         "cum_pnl_usd": 4.7825,
-        "cum_pnl_krw": 6381
+        "cum_pnl_krw": 6349
       },
       {
         "time": "2026-08-26T17:59:28.044125+09:00",
         "coin": "CRV",
         "pnl_usd": 0.1983,
         "cum_pnl_usd": 4.9808,
-        "cum_pnl_krw": 6646
+        "cum_pnl_krw": 6613
       },
       {
         "time": "2026-08-27T06:08:22.003073+09:00",
         "coin": "CRV",
         "pnl_usd": -0.0834,
         "cum_pnl_usd": 4.8974,
-        "cum_pnl_krw": 6535
+        "cum_pnl_krw": 6502
       },
       {
         "time": "2026-08-27T19:26:59.772727+09:00",
         "coin": "ZRO",
         "pnl_usd": 0.0139,
         "cum_pnl_usd": 4.9113,
-        "cum_pnl_krw": 6553
+        "cum_pnl_krw": 6520
       },
       {
         "time": "2026-08-27T19:27:16.122035+09:00",
         "coin": "CRV",
         "pnl_usd": -0.116,
         "cum_pnl_usd": 4.7953,
-        "cum_pnl_krw": 6398
+        "cum_pnl_krw": 6366
       },
       {
         "time": "2026-08-27T20:28:57.860151+09:00",
         "coin": "ZRO",
         "pnl_usd": -0.0432,
         "cum_pnl_usd": 4.7521,
-        "cum_pnl_krw": 6341
+        "cum_pnl_krw": 6309
       },
       {
         "time": "2026-08-27T21:32:38.852070+09:00",
         "coin": "RE",
         "pnl_usd": -0.0407,
         "cum_pnl_usd": 4.7114,
-        "cum_pnl_krw": 6286
+        "cum_pnl_krw": 6255
       },
       {
         "time": "2026-08-27T21:41:47.236268+09:00",
         "coin": "CRV",
         "pnl_usd": -0.208,
         "cum_pnl_usd": 4.5034,
-        "cum_pnl_krw": 6009
+        "cum_pnl_krw": 5979
       },
       {
         "time": "2026-08-27T22:25:19.837808+09:00",
         "coin": "ZRO",
         "pnl_usd": -0.1235,
         "cum_pnl_usd": 4.3799,
-        "cum_pnl_krw": 5844
+        "cum_pnl_krw": 5815
       },
       {
         "time": "2026-08-27T23:45:29.642557+09:00",
         "coin": "RE",
         "pnl_usd": -0.0922,
         "cum_pnl_usd": 4.2877,
-        "cum_pnl_krw": 5721
+        "cum_pnl_krw": 5692
       },
       {
         "time": "2026-08-29T01:02:02.890525+09:00",
         "coin": "CRV",
         "pnl_usd": 0.0431,
         "cum_pnl_usd": 4.3308,
-        "cum_pnl_krw": 5779
+        "cum_pnl_krw": 5750
       },
       {
         "time": "2026-08-31T12:11:13.186880+09:00",
         "coin": "RE",
         "pnl_usd": -0.0717,
         "cum_pnl_usd": 4.2591,
-        "cum_pnl_krw": 5683
+        "cum_pnl_krw": 5654
       },
       {
         "time": "2026-09-09T14:42:51.423615+09:00",
         "coin": "RE",
         "pnl_usd": -0.1572,
         "cum_pnl_usd": 4.1019,
-        "cum_pnl_krw": 5473
+        "cum_pnl_krw": 5446
       },
       {
         "time": "2026-09-09T17:01:19.170464+09:00",
         "coin": "RE",
         "pnl_usd": -0.2566,
         "cum_pnl_usd": 3.8453,
-        "cum_pnl_krw": 5131
+        "cum_pnl_krw": 5105
       },
       {
         "time": "2026-09-09T19:05:17.239857+09:00",
         "coin": "RE",
         "pnl_usd": -0.1318,
         "cum_pnl_usd": 3.7135,
-        "cum_pnl_krw": 4955
+        "cum_pnl_krw": 4930
       },
       {
         "time": "2026-09-09T21:20:42.521939+09:00",
         "coin": "RE",
         "pnl_usd": -0.1683,
         "cum_pnl_usd": 3.5452,
-        "cum_pnl_krw": 4730
+        "cum_pnl_krw": 4707
       }
     ],
     "total_pnl_usd": 3.5452,
-    "total_pnl_krw": 4730,
+    "total_pnl_krw": 4707,
     "trade_count": 44
   }
 };
