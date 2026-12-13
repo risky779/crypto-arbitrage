@@ -1,5 +1,5 @@
 const pnlData = {
-  "updated_at": "2026-12-14 05:17:39",
+  "updated_at": "2026-12-14 06:18:15",
   "live_bots": {
     "hedge_swing": {
       "cycles": 3,
@@ -305,22 +305,22 @@ const pnlData = {
     "bithumb": [
       {
         "coin": "ATOM",
-        "bithumb_krw": 1327.0,
-        "okx_usdt": 0.981,
-        "okx_krw": 1300.365908685,
-        "raw_spread": -2.01,
+        "bithumb_krw": 1326.0,
+        "okx_usdt": 0.979,
+        "okx_krw": 1297.714805915,
+        "raw_spread": -2.13,
         "friction": 0.33,
-        "net_spread": -2.34,
+        "net_spread": -2.46,
         "target_spread": 1.0
       },
       {
         "coin": "DOGE",
-        "bithumb_krw": 64.96,
-        "okx_usdt": 0.04813,
-        "okx_krw": 63.798788160049995,
-        "raw_spread": -1.79,
+        "bithumb_krw": 64.97,
+        "okx_usdt": 0.04814,
+        "okx_krw": 63.8120436739,
+        "raw_spread": -1.78,
         "friction": 0.33,
-        "net_spread": -2.12,
+        "net_spread": -2.11,
         "target_spread": 1.0
       },
       {
@@ -335,32 +335,32 @@ const pnlData = {
       },
       {
         "coin": "SOL",
-        "bithumb_krw": 78200.0,
-        "okx_usdt": 57.92,
-        "okx_krw": 76775.9362192,
-        "raw_spread": -1.82,
+        "bithumb_krw": 78150.0,
+        "okx_usdt": 57.95,
+        "okx_krw": 76815.70276075,
+        "raw_spread": -1.71,
         "friction": 0.33,
-        "net_spread": -2.15,
+        "net_spread": -2.04,
         "target_spread": 1.0
       },
       {
         "coin": "XRP",
-        "bithumb_krw": 1065.0,
-        "okx_usdt": 0.79,
-        "okx_krw": 1047.18559415,
-        "raw_spread": -1.67,
+        "bithumb_krw": 1069.0,
+        "okx_usdt": 0.792,
+        "okx_krw": 1049.8366969200001,
+        "raw_spread": -1.79,
         "friction": 0.33,
-        "net_spread": -2.0,
+        "net_spread": -2.12,
         "target_spread": 1.0
       },
       {
         "coin": "ENA",
         "bithumb_krw": 136.0,
-        "okx_usdt": 0.10044,
-        "okx_krw": 133.1383811094,
-        "raw_spread": -2.1,
+        "okx_usdt": 0.10087,
+        "okx_krw": 133.70836820495,
+        "raw_spread": -1.69,
         "friction": 0.33,
-        "net_spread": -2.43,
+        "net_spread": -2.02,
         "target_spread": 1.0
       }
     ],
@@ -368,45 +368,45 @@ const pnlData = {
       {
         "coin": "ATOM",
         "coinone_krw": 1326.0,
-        "okx_usdt": 0.981,
-        "okx_krw": 1300.365908685,
-        "raw_spread": -1.93,
+        "okx_usdt": 0.979,
+        "okx_krw": 1297.714805915,
+        "raw_spread": -2.13,
         "friction": 0.33,
-        "net_spread": -2.26,
+        "net_spread": -2.46,
         "target_spread": 1.2
       },
       {
         "coin": "DOGE",
-        "coinone_krw": 64.95,
-        "okx_usdt": 0.04813,
-        "okx_krw": 63.798788160049995,
-        "raw_spread": -1.77,
+        "coinone_krw": 65.0,
+        "okx_usdt": 0.04814,
+        "okx_krw": 63.8120436739,
+        "raw_spread": -1.83,
         "friction": 0.33,
-        "net_spread": -2.1,
+        "net_spread": -2.16,
         "target_spread": 1.2
       },
       {
         "coin": "ADA",
-        "coinone_krw": 167.5,
+        "coinone_krw": 168.2,
         "okx_usdt": 0.1243,
         "okx_krw": 164.7660371555,
-        "raw_spread": -1.63,
+        "raw_spread": -2.04,
         "friction": 0.33,
-        "net_spread": -1.96,
+        "net_spread": -2.37,
         "target_spread": 1.2
       },
       {
         "coin": "SOL",
-        "coinone_krw": 78150.0,
-        "okx_usdt": 57.92,
-        "okx_krw": 76775.9362192,
-        "raw_spread": -1.76,
+        "coinone_krw": 78200.0,
+        "okx_usdt": 57.95,
+        "okx_krw": 76815.70276075,
+        "raw_spread": -1.77,
         "friction": 0.33,
-        "net_spread": -2.09,
+        "net_spread": -2.1,
         "target_spread": 1.2
       }
     ],
-    "updated_at": "2026-12-14 05:17:40"
+    "updated_at": "2026-12-14 06:18:17"
   },
   "perp_hedge_bot": {
     "label": "\ud604\uc120\ubd07 (RE/ZRO/CRV/EDEN)",
