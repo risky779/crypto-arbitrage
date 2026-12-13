@@ -1,5 +1,5 @@
 const pnlData = {
-  "updated_at": "2026-12-13 18:13:52",
+  "updated_at": "2026-12-13 19:14:11",
   "live_bots": {
     "hedge_swing": {
       "cycles": 3,
@@ -305,19 +305,19 @@ const pnlData = {
     "bithumb": [
       {
         "coin": "ATOM",
-        "bithumb_krw": 1339.0,
-        "okx_usdt": 0.997,
-        "okx_krw": 1321.574730845,
-        "raw_spread": -1.3,
+        "bithumb_krw": 1341.0,
+        "okx_usdt": 1.001,
+        "okx_krw": 1326.876936385,
+        "raw_spread": -1.05,
         "friction": 0.33,
-        "net_spread": -1.63,
+        "net_spread": -1.38,
         "target_spread": 1.0
       },
       {
         "coin": "DOGE",
-        "bithumb_krw": 65.85,
-        "okx_usdt": 0.04877,
-        "okx_krw": 64.64714104645,
+        "bithumb_krw": 65.68,
+        "okx_usdt": 0.04864,
+        "okx_krw": 64.4748193664,
         "raw_spread": -1.83,
         "friction": 0.33,
         "net_spread": -2.16,
@@ -326,28 +326,28 @@ const pnlData = {
       {
         "coin": "ADA",
         "bithumb_krw": 169.0,
-        "okx_usdt": 0.1247,
-        "okx_krw": 165.2962577095,
-        "raw_spread": -2.19,
+        "okx_usdt": 0.1248,
+        "okx_krw": 165.42881284799998,
+        "raw_spread": -2.11,
         "friction": 0.33,
-        "net_spread": -2.52,
+        "net_spread": -2.44,
         "target_spread": 1.0
       },
       {
         "coin": "SOL",
-        "bithumb_krw": 78200.0,
-        "okx_usdt": 57.88,
-        "okx_krw": 76722.9141638,
-        "raw_spread": -1.89,
+        "bithumb_krw": 78400.0,
+        "okx_usdt": 58.06,
+        "okx_krw": 76961.51341310001,
+        "raw_spread": -1.83,
         "friction": 0.33,
-        "net_spread": -2.22,
+        "net_spread": -2.16,
         "target_spread": 1.0
       },
       {
         "coin": "XRP",
-        "bithumb_krw": 1062.0,
-        "okx_usdt": 0.7865,
-        "okx_krw": 1042.5461643024998,
+        "bithumb_krw": 1061.0,
+        "okx_usdt": 0.7858,
+        "okx_krw": 1041.618278333,
         "raw_spread": -1.83,
         "friction": 0.33,
         "net_spread": -2.16,
@@ -355,12 +355,12 @@ const pnlData = {
       },
       {
         "coin": "ENA",
-        "bithumb_krw": 135.0,
-        "okx_usdt": 0.10069,
-        "okx_krw": 133.46976895565,
-        "raw_spread": -1.13,
+        "bithumb_krw": 137.0,
+        "okx_usdt": 0.10098,
+        "okx_krw": 133.85417885729998,
+        "raw_spread": -2.3,
         "friction": 0.33,
-        "net_spread": -1.46,
+        "net_spread": -2.63,
         "target_spread": 1.0
       }
     ],
@@ -368,45 +368,45 @@ const pnlData = {
       {
         "coin": "ATOM",
         "coinone_krw": 1353.0,
-        "okx_usdt": 0.997,
-        "okx_krw": 1321.574730845,
-        "raw_spread": -2.32,
+        "okx_usdt": 1.001,
+        "okx_krw": 1326.876936385,
+        "raw_spread": -1.93,
         "friction": 0.33,
-        "net_spread": -2.65,
+        "net_spread": -2.26,
         "target_spread": 1.2
       },
       {
         "coin": "DOGE",
-        "coinone_krw": 65.9,
-        "okx_usdt": 0.04877,
-        "okx_krw": 64.64714104645,
-        "raw_spread": -1.9,
+        "coinone_krw": 65.7,
+        "okx_usdt": 0.04864,
+        "okx_krw": 64.4748193664,
+        "raw_spread": -1.86,
         "friction": 0.33,
-        "net_spread": -2.23,
+        "net_spread": -2.19,
         "target_spread": 1.2
       },
       {
         "coin": "ADA",
-        "coinone_krw": 168.8,
-        "okx_usdt": 0.1247,
-        "okx_krw": 165.2962577095,
-        "raw_spread": -2.08,
+        "coinone_krw": 168.7,
+        "okx_usdt": 0.1248,
+        "okx_krw": 165.42881284799998,
+        "raw_spread": -1.94,
         "friction": 0.33,
-        "net_spread": -2.41,
+        "net_spread": -2.27,
         "target_spread": 1.2
       },
       {
         "coin": "SOL",
-        "coinone_krw": 78150.0,
-        "okx_usdt": 57.88,
-        "okx_krw": 76722.9141638,
+        "coinone_krw": 78400.0,
+        "okx_usdt": 58.06,
+        "okx_krw": 76961.51341310001,
         "raw_spread": -1.83,
         "friction": 0.33,
         "net_spread": -2.16,
         "target_spread": 1.2
       }
     ],
-    "updated_at": "2026-12-13 18:13:53"
+    "updated_at": "2026-12-13 19:14:12"
   },
   "perp_hedge_bot": {
     "label": "\ud604\uc120\ubd07 (RE/ZRO/CRV/EDEN)",
